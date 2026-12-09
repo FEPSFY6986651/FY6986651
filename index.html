@@ -470,6 +470,8 @@ const FutureCount = displayWordCount("Future_InText");
 
 const Future2Count = displayWordCount("Future2_InText");
 
+ const ConclusionCount = displayWordCount("Conclusion_InText");
+
 const totalWordCount =
     AbstractCount +
     IntroductionCount +
@@ -486,7 +488,8 @@ const totalWordCount =
     CFDCount +
     CFD2Count +
     FutureCount +
-    Future2Count;
+    Future2Count +
+    ConclusionCount;
     document.getElementById("totalWordCount").innerText =
     `Total word count: ${totalWordCount}`;
 
